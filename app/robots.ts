@@ -16,19 +16,58 @@ export default function robots(): MetadataRoute.Robots {
           '/tmp/',
           '*.json$',
           '/node_modules/',
+          '/merci',  // Page de remerciement non indexable
         ],
         crawlDelay: 1,
       },
-      // Règles spécifiques pour les bots de recherche principaux
+      // Règles optimisées pour Googlebot (priorité SEO)
       {
         userAgent: 'Googlebot',
-        allow: '/',
-        disallow: ['/api/', '/_next/'],
+        allow: [
+          '/',
+          '/secteur/',
+          '/services/',
+          '/contact',
+          '/avis-client',
+        ],
+        disallow: [
+          '/api/',
+          '/_next/',
+          '/merci',
+          '/private/',
+          '/admin/',
+        ],
+        crawlDelay: 0.5,  // Plus rapide pour Google
       },
+      // Règles pour Bingbot
       {
         userAgent: 'Bingbot',
+        allow: [
+          '/',
+          '/secteur/',
+          '/services/',
+          '/contact',
+          '/avis-client',
+        ],
+        disallow: [
+          '/api/',
+          '/_next/',
+          '/merci',
+          '/private/',
+          '/admin/',
+        ],
+        crawlDelay: 1,
+      },
+      // Règles pour les autres moteurs de recherche
+      {
+        userAgent: 'Slurp',  // Yahoo
         allow: '/',
-        disallow: ['/api/', '/_next/'],
+        disallow: ['/api/', '/_next/', '/merci'],
+      },
+      {
+        userAgent: 'DuckDuckBot',  // DuckDuckGo
+        allow: '/',
+        disallow: ['/api/', '/_next/', '/merci'],
       },
     ],
     sitemap: `${seoConfig.siteUrl}/sitemap.xml`,
