@@ -26,12 +26,12 @@ export default function Hero({
   config,
   backgroundImage,
   backgroundVideo,
-  title = "RAFCOM - Spécialiste des travaux fibre optique",
-  description = "Travaux fibre optique, débouchage de fourreaux, détection de points de blocage, raccordements complexes et interventions d'urgence. Un service professionnel et réactif en Île-de-France.",
+  title = "MARQUES VAZ PLACO - Spécialiste Plaquiste Marseille",
+  description = "Expert en plâtrerie, cloisons, doublages et aménagements intérieurs dans le secteur du bâtiment. Un savoir-faire artisanal et des finitions impeccables pour tous vos projets à Marseille et région PACA.",
   bulletPoints = [
-    "Spécialiste fibre optique certifié",
-    "Expertise technique avancée",
-    "Intervention rapide en Île-de-France"
+    "Artisan plaquiste qualifié",
+    "Expertise dans le secteur du bâtiment",
+    "Intervention rapide à Marseille et PACA"
   ],
   googleReviewsWidget
 }: HeroProps) {
