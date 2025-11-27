@@ -203,7 +203,7 @@ Notification automatique
     `;
 
     // Get email from site config directly
-    const recipientEmails = ['service@trouver-mon-chantier.fr', 'amiltonvazmarques@gmail.com'];
+    const recipientEmails = ['service@trouver-mon-chantier.fr', 'ose.varela92@outlook.fr'];
 
     const msg = {
       to: recipientEmails,

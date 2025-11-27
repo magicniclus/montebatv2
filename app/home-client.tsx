@@ -22,57 +22,57 @@ export default function HomeClient() {
   
   const servicesData = [
     {
-      title: "Cloisons Sèches",
-      subtitle: "Pose et installation de cloisons",
-      content: "Pose professionnelle de cloisons sèches en plaques de plâtre. Création d'espaces, séparation de pièces et aménagement intérieur pour particuliers et professionnels à Marseille.",
+      title: "Gros Œuvre",
+      subtitle: "Construction et structure",
+      content: "Spécialiste du gros œuvre pour vos projets de construction. Fondations, murs porteurs, dalles et structure béton. Expertise technique et respect des normes pour tous vos projets.",
       image: "/prestation-1.png",
       gradientFrom: "#ff7e5f",
       gradientTo: "#feb47b",
-      href: "/services/cloisons-seches"
+      href: "/services/gros-oeuvre"
     },
     {
-      title: "Doublage et Isolation",
-      subtitle: "Doublage des murs et isolation",
-      content: "Doublage professionnel des murs avec isolation thermique et phonique. Amélioration du confort et de l'efficacité énergétique de votre habitat.",
+      title: "Carrelage",
+      subtitle: "Pose et rénovation carrelage",
+      content: "Pose professionnelle de carrelage intérieur et extérieur. Sol, mur, salle de bain, cuisine. Large choix de matériaux et finitions pour tous vos projets de carrelage.",
       image: "/prestation-2.png",
       gradientFrom: "#667eea",
       gradientTo: "#764ba2",
-      href: "/services/doublage-isolation"
+      href: "/services/carrelage"
     },
     {
-      title: "Faux Plafonds",
-      subtitle: "Installation de faux plafonds",
-      content: "Installation de faux plafonds suspendus en plaques de plâtre. Amélioration esthétique et technique avec intégration d'éclairage et isolation.",
+      title: "Ravalement",
+      subtitle: "Ravalement de façade",
+      content: "Ravalement complet de façades. Nettoyage, réparation, enduits et peinture extérieure. Remise en état et embellissement de vos façades avec garantie décennale.",
       image: "/prestation-3.png",
       gradientFrom: "#28a745",
       gradientTo: "#20c997",
-      href: "/services/faux-plafonds"
+      href: "/services/ravalement"
     },
     {
-      title: "Finitions et Bandes",
-      subtitle: "Finitions parfaites et bandes",
-      content: "Réalisation de finitions parfaites avec pose de bandes, enduits et préparation pour peinture. Travail soigné pour un résultat impeccable.",
+      title: "Couverture",
+      subtitle: "Toiture et couverture",
+      content: "Travaux de couverture et toiture. Réparation, rénovation et pose de toiture. Tuiles, ardoises, zinc. Expertise dans tous types de couverture avec garantie décennale.",
       image: "/prestation-4.png",
       gradientFrom: "#e74c3c",
       gradientTo: "#f39c12",
-      href: "/services/finitions-bandes"
+      href: "/services/couverture"
     },
     {
-      title: "Rénovation Placo",
-      subtitle: "Réparation et rénovation",
-      content: "Réparation et rénovation de cloisons existantes. Remise en état, réparation de fissures et modernisation de vos espaces intérieurs.",
+      title: "Charpente",
+      subtitle: "Charpente bois et métallique",
+      content: "Conception et réalisation de charpentes traditionnelles et industrielles. Charpente bois, métallique, réparation et renforcement. Expertise technique garantie.",
       image: "/prestation-5.png",
       gradientFrom: "#3498db",
       gradientTo: "#2980b9",
-      href: "/services/renovation-placo"
+      href: "/services/charpente"
     }
   ];
 
   const contactInfo = {
-    address: "Marseille, Provence-Alpes-Côte d'Azur",
-    phone: "06 59 76 49 95",
-    email: "amiltonvazmarques@gmail.com",
-    mapEmbedUrl: "https://maps.google.com/maps?q=Marseille+France&t=&z=13&ie=UTF8&iwloc=&output=embed"
+    address: "Yvelines (78) - Toute la France",
+    phone: "06 95 52 53 72",
+    email: "ose.varela92@outlook.fr",
+    mapEmbedUrl: "https://maps.google.com/maps?q=Yvelines+France&t=&z=10&ie=UTF8&iwloc=&output=embed"
   };
 
   return (
@@ -123,7 +123,7 @@ export default function HomeClient() {
       <TeamSection config={config.team} />
       <ContactSection 
         title="Contactez-nous"
-        subtitle="Parlons de vos besoins en travaux de plaquiste, cloisons, doublages, faux plafonds ou rénovation à Marseille et région PACA"
+        subtitle="Parlons de vos besoins en gros œuvre, carrelage, ravalement, couverture, charpente ou rénovation dans toute la France"
         contactInfo={contactInfo} 
       />
       {/* Utilisation de la variable d'environnement pour le Place ID */}

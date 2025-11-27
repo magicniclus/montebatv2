@@ -3,12 +3,12 @@ import MerciClient from './merci-client';
 
 // Métadonnées SEO pour la page merci
 export const metadata: Metadata = {
-  title: "Merci - RAFCOM | Demande Reçue",
-  description: "Merci pour votre demande de devis ! RAFCOM vous recontactera rapidement pour votre projet de travaux fibre, débouchage fourreaux, détection blocages ou urgences fibre en Île-de-France.",
-  keywords: "merci demande devis, confirmation contact RAFCOM, demande reçue fibre optique, suivi projet Paris",
-  authors: [{ name: "RAFCOM" }],
-  creator: "RAFCOM",
-  publisher: "RAFCOM",
+  title: "Merci - MONTEBAT | Demande Reçue",
+  description: "Merci pour votre demande de devis ! MONTEBAT vous recontactera rapidement pour votre projet de gros œuvre, carrelage, ravalement, couverture ou charpente dans toute la France.",
+  keywords: "merci demande devis, confirmation contact MONTEBAT, demande reçue bâtiment, suivi projet construction",
+  authors: [{ name: "MONTEBAT" }],
+  creator: "MONTEBAT",
+  publisher: "MONTEBAT",
   robots: {
     index: false,
     follow: false,

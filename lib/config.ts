@@ -16,7 +16,6 @@ export interface HeroConfig {
   buttonText: string;
   buttonHref: string;
   backgroundImage?: string;
-  backgroundVideo?: string;
   bulletPoints?: string[];
 }
 

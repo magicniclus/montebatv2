@@ -6,39 +6,39 @@ import { ChevronRight } from 'lucide-react';
 
 const servicesData = [
   {
-    title: "Cloisons Sèches",
-    subtitle: "Pose et installation de cloisons",
-    content: "Pose professionnelle de cloisons sèches en plaques de plâtre. Création d'espaces, séparation de pièces et aménagement intérieur pour particuliers et professionnels à Marseille.",
+    title: "Gros Œuvre",
+    subtitle: "Construction et structure",
+    content: "Spécialiste du gros œuvre pour vos projets de construction. Fondations, murs porteurs, dalles et structure béton. Expertise technique et respect des normes pour tous vos projets.",
     image: "/prestation-1.png",
-    href: "/services/cloisons-seches"
+    href: "/services/gros-oeuvre"
   },
   {
-    title: "Doublage et Isolation",
-    subtitle: "Doublage des murs et isolation",
-    content: "Doublage professionnel des murs avec isolation thermique et phonique. Amélioration du confort et de l'efficacité énergétique de votre habitat.",
+    title: "Carrelage",
+    subtitle: "Pose et rénovation carrelage",
+    content: "Pose professionnelle de carrelage intérieur et extérieur. Sol, mur, salle de bain, cuisine. Large choix de matériaux et finitions pour tous vos projets de carrelage.",
     image: "/prestation-2.png",
-    href: "/services/doublage-isolation"
+    href: "/services/carrelage"
   },
   {
-    title: "Faux Plafonds",
-    subtitle: "Installation de faux plafonds",
-    content: "Installation de faux plafonds suspendus en plaques de plâtre. Amélioration esthétique et technique avec intégration d'éclairage et isolation.",
+    title: "Ravalement",
+    subtitle: "Ravalement de façade",
+    content: "Ravalement complet de façades. Nettoyage, réparation, enduits et peinture extérieure. Remise en état et embellissement de vos façades avec garantie décennale.",
     image: "/prestation-3.png",
-    href: "/services/faux-plafonds"
+    href: "/services/ravalement"
   },
   {
-    title: "Finitions et Bandes",
-    subtitle: "Finitions parfaites et bandes",
-    content: "Réalisation de finitions parfaites avec pose de bandes, enduits et préparation pour peinture. Travail soigné pour un résultat impeccable.",
+    title: "Couverture",
+    subtitle: "Toiture et couverture",
+    content: "Travaux de couverture et toiture. Réparation, rénovation et pose de toiture. Tuiles, ardoises, zinc. Expertise dans tous types de couverture avec garantie décennale.",
     image: "/prestation-4.png",
-    href: "/services/finitions-bandes"
+    href: "/services/couverture"
   },
   {
-    title: "Rénovation Placo",
-    subtitle: "Réparation et rénovation",
-    content: "Réparation et rénovation de cloisons existantes. Remise en état, réparation de fissures et modernisation de vos espaces intérieurs.",
+    title: "Charpente",
+    subtitle: "Charpente bois et métallique",
+    content: "Conception et réalisation de charpentes traditionnelles et industrielles. Charpente bois, métallique, réparation et renforcement. Expertise technique garantie.",
     image: "/prestation-5.png",
-    href: "/services/renovation-placo"
+    href: "/services/charpente"
   }
 ];
 
@@ -50,11 +50,11 @@ export default function ServicesClient() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
-              Nos Services de Plaquiste
+              Nos Services Entrepreneur Bâtiment
             </h1>
             <p className="text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-8">
-              Marques Vaz Placo vous propose une gamme complète de services de plaquiste à Marseille et région PACA. 
-              Devis gratuit et personnalisé pour tous vos projets.
+              MONTEBAT vous propose une gamme complète de services d'entrepreneur du bâtiment en Île-de-France. 
+              Devis gratuit et personnalisé pour tous vos projets de construction et rénovation.
             </p>
           </div>
         </div>
@@ -105,11 +105,11 @@ export default function ServicesClient() {
             Besoin d'un devis gratuit ?
           </h2>
           <p className="text-xl text-gray-600 mb-8">
-            Contactez Marques Vaz Placo pour obtenir un devis personnalisé et sans engagement pour vos travaux de plaquiste à Marseille.
+            Contactez MONTEBAT pour obtenir un devis personnalisé et sans engagement pour vos travaux de bâtiment en Île-de-France.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="tel:0659764995"
+              href="tel:0695525372"
               className="inline-flex items-center justify-center px-8 py-4 bg-orange-500 hover:bg-orange-600 text-white font-semibold rounded-lg transition-colors"
             >
               Appeler maintenant

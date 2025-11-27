@@ -2,12 +2,12 @@ import { Metadata } from 'next';
 import SecteurIndexClient from './SecteurIndexClient';
 
 export const metadata: Metadata = {
-  title: 'Nos secteurs d\'intervention - MARQUES VAZ PLACO | Plaquiste Provence-Alpes-Côte d\'Azur',
-  description: 'Découvrez tous nos secteurs d\'intervention en PACA. Travaux de plaquiste, cloisons sèches, doublage, faux plafonds dans 28 secteurs autour de Marseille.',
-  keywords: 'plaquiste Marseille, secteurs intervention MARQUES VAZ PLACO, travaux placo PACA, cloisons sèches Marseille, plaquiste Bouches-du-Rhône',
+  title: 'Nos secteurs d\'intervention - MONTEBAT | Entrepreneur Bâtiment Île-de-France',
+  description: 'Découvrez tous nos secteurs d\'intervention en Île-de-France. Travaux de bâtiment, gros œuvre, carrelage, ravalement, couverture et charpente dans 20 villes des Yvelines et Hauts-de-Seine.',
+  keywords: 'entrepreneur bâtiment Île-de-France, secteurs intervention MONTEBAT, travaux bâtiment Yvelines, gros œuvre Hauts-de-Seine, entrepreneur construction Paris',
   openGraph: {
-    title: 'Nos secteurs d\'intervention - MARQUES VAZ PLACO',
-    description: 'Découvrez tous nos secteurs d\'intervention en PACA. Travaux de plaquiste, cloisons sèches, doublage, faux plafonds dans 28 secteurs autour de Marseille.',
+    title: 'Nos secteurs d\'intervention - MONTEBAT',
+    description: 'Découvrez tous nos secteurs d\'intervention en Île-de-France. Travaux de bâtiment, gros œuvre, carrelage, ravalement, couverture et charpente dans 20 villes des Yvelines et Hauts-de-Seine.',
     type: 'website',
   },
 };

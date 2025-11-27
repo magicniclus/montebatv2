@@ -15,7 +15,6 @@ import FormLoader from '@/components/FormLoader';
 interface HeroProps {
   config?: HeroConfig;
   backgroundImage?: string;
-  backgroundVideo?: string;
   title?: string;
   description?: string;
   bulletPoints?: string[];
@@ -25,13 +24,12 @@ interface HeroProps {
 export default function Hero({
   config,
   backgroundImage,
-  backgroundVideo,
-  title = "MARQUES VAZ PLACO - Spécialiste Plaquiste Marseille",
-  description = "Expert en plâtrerie, cloisons, doublages et aménagements intérieurs dans le secteur du bâtiment. Un savoir-faire artisanal et des finitions impeccables pour tous vos projets à Marseille et région PACA.",
+  title = "MONTEBAT - Entrepreneur du Bâtiment Multi-Spécialités",
+  description = "Entrepreneur du bâtiment spécialisé dans le gros œuvre, carrelage, ravalement, couverture et charpente. Plus de 5 ans d'expérience dans le secteur du bâtiment avec une équipe qualifiée pour tous vos projets de construction et rénovation.",
   bulletPoints = [
-    "Artisan plaquiste qualifié",
-    "Expertise dans le secteur du bâtiment",
-    "Intervention rapide à Marseille et PACA"
+    "Entrepreneur du bâtiment depuis 5 ans",
+    "Équipe de 2 à 5 collaborateurs qualifiés",
+    "Intervention dans toute la France"
   ],
   googleReviewsWidget
 }: HeroProps) {
@@ -42,7 +40,6 @@ export default function Hero({
   // const heroButtonText = config?.buttonText || "Demander un devis";
   // const heroButtonHref = config?.buttonHref || "#contact";
   const heroBackgroundImage = config?.backgroundImage || backgroundImage;
-  const heroBackgroundVideo = config?.backgroundVideo || backgroundVideo;
   const router = useRouter();
   const [formData, setFormData] = useState<FormData>({
     nom: '',
@@ -103,11 +100,8 @@ export default function Hero({
     }
   };
 
-  // Background styles
+  // Background styles - Utilise maintenant uniquement l'image bg.png
   // const getBackgroundStyle = () => {
-  //   if (heroBackgroundVideo) {
-  //     return {};
-  //   }
   //   if (heroBackgroundImage) {
   //     return {
   //       backgroundImage: `url(${heroBackgroundImage})`,
@@ -123,23 +117,13 @@ export default function Hero({
     <section className="relative min-h-screen md:min-h-[calc(100vh-80px)] md:h-[calc(100vh-81px)] flex items-center overflow-hidden md:py-0 py-40">
       {/* Background */}
       <div className="absolute inset-0 z-0">
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          className="w-full h-full object-cover"
-        >
-          <source src="/video.mp4" type="video/mp4" />
-          {/* Fallback image si la vidéo ne charge pas */}
-          <Image
-            src="/bg.png"
-            alt="MARQUES VAZ PLACO - Spécialiste Plaquiste Marseille"
-            fill
-            className="object-cover"
-            priority
-          />
-        </video>
+        <Image
+          src={heroBackgroundImage || "/bg.png"}
+          alt="MONTEBAT - Entrepreneur du Bâtiment Multi-Spécialités"
+          fill
+          className="object-cover"
+          priority
+        />
         {/* Overlay */}
         <div className="absolute inset-0 bg-black/40"></div>
       </div>

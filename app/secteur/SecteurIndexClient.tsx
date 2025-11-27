@@ -6,34 +6,26 @@ import { MapPin, ChevronRight, Star, Building2, Phone } from 'lucide-react';
 import Breadcrumb from '@/components/Breadcrumb';
 
 const sectors = [
-  { name: 'Marseille (13)', slug: 'plaquiste-marseille-13' },
-  { name: 'Marseille 1er', slug: 'plaquiste-marseille-01' },
-  { name: 'Marseille 2ème', slug: 'plaquiste-marseille-02' },
-  { name: 'Marseille 3ème', slug: 'plaquiste-marseille-03' },
-  { name: 'Marseille 4ème', slug: 'plaquiste-marseille-04' },
-  { name: 'Marseille 6ème', slug: 'plaquiste-marseille-06' },
-  { name: 'Marseille 7ème', slug: 'plaquiste-marseille-07' },
-  { name: 'Marseille 8ème', slug: 'plaquiste-marseille-08' },
-  { name: 'Marseille 9ème', slug: 'plaquiste-marseille-09' },
-  { name: 'Marseille 11ème', slug: 'plaquiste-marseille-11' },
-  { name: 'Marseille 12ème', slug: 'plaquiste-marseille-12' },
-  { name: 'Marseille 14ème', slug: 'plaquiste-marseille-14' },
-  { name: 'Aix-en-Provence', slug: 'plaquiste-aix-en-provence' },
-  { name: 'Aubagne', slug: 'plaquiste-aubagne' },
-  { name: 'Martigues', slug: 'plaquiste-martigues' },
-  { name: 'Salon-de-Provence', slug: 'plaquiste-salon-de-provence' },
-  { name: 'Istres', slug: 'plaquiste-istres' },
-  { name: 'Vitrolles', slug: 'plaquiste-vitrolles' },
-  { name: 'Cassis', slug: 'plaquiste-cassis' },
-  { name: 'La Ciotat', slug: 'plaquiste-la-ciotat' },
-  { name: 'Gardanne', slug: 'plaquiste-gardanne' },
-  { name: 'Carnoux-en-Provence', slug: 'plaquiste-carnoux-en-provence' },
-  { name: 'La Penne-sur-Huveaune', slug: 'plaquiste-la-penne-sur-huveaune' },
-  { name: 'Roquevaire', slug: 'plaquiste-roquevaire' },
-  { name: 'Gémenos', slug: 'plaquiste-gemenos' },
-  { name: 'Roquefort-la-Bédoule', slug: 'plaquiste-roquefort-la-bedoule' },
-  { name: 'Allauch', slug: 'plaquiste-allauch' },
-  { name: 'La Destrousse', slug: 'plaquiste-la-destrousse' }
+  { name: 'Saint-Germain-en-Laye', slug: 'entrepreneur-batiment-saint-germain-en-laye' },
+  { name: 'Poissy', slug: 'entrepreneur-batiment-poissy' },
+  { name: 'Maisons-Laffitte', slug: 'entrepreneur-batiment-maisons-laffitte' },
+  { name: 'Sartrouville', slug: 'entrepreneur-batiment-sartrouville' },
+  { name: 'Mantes-la-Jolie', slug: 'entrepreneur-batiment-mantes-la-jolie' },
+  { name: 'Houilles', slug: 'entrepreneur-batiment-houilles' },
+  { name: 'Versailles', slug: 'entrepreneur-batiment-versailles' },
+  { name: 'Le Chesnay-Rocquencourt', slug: 'entrepreneur-batiment-le-chesnay-rocquencourt' },
+  { name: 'Montigny-le-Bretonneux', slug: 'entrepreneur-batiment-montigny-le-bretonneux' },
+  { name: 'Conflans-Sainte-Honorine', slug: 'entrepreneur-batiment-conflans-sainte-honorine' },
+  { name: 'Nanterre', slug: 'entrepreneur-batiment-nanterre' },
+  { name: 'Colombes', slug: 'entrepreneur-batiment-colombes' },
+  { name: 'Courbevoie', slug: 'entrepreneur-batiment-courbevoie' },
+  { name: 'Asnières-sur-Seine', slug: 'entrepreneur-batiment-asnieres-sur-seine' },
+  { name: 'Rueil-Malmaison', slug: 'entrepreneur-batiment-rueil-malmaison' },
+  { name: 'Boulogne-Billancourt', slug: 'entrepreneur-batiment-boulogne-billancourt' },
+  { name: 'Levallois-Perret', slug: 'entrepreneur-batiment-levallois-perret' },
+  { name: 'Suresnes', slug: 'entrepreneur-batiment-suresnes' },
+  { name: 'Gennevilliers', slug: 'entrepreneur-batiment-gennevilliers' },
+  { name: 'Clichy', slug: 'entrepreneur-batiment-clichy' }
 ];
 
 export default function SecteurIndexClient() {
@@ -56,25 +48,25 @@ export default function SecteurIndexClient() {
             </div>
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
-              Nos secteurs d'intervention plaquiste
+              Nos secteurs d'intervention bâtiment
             </h1>
             <p className="text-xl md:text-2xl text-gray-200 mb-8 max-w-3xl mx-auto">
-              Découvrez nos prestations de plaquiste en Provence-Alpes-Côte d'Azur : 
-              cloisons sèches, doublage, faux plafonds, finitions et rénovation placo.
+              Découvrez nos prestations d'entrepreneur du bâtiment en Île-de-France : 
+              gros œuvre, carrelage, ravalement, couverture et charpente.
             </p>
             
             <div className="flex flex-wrap justify-center items-center gap-4 mb-8">
               <div className="flex items-center space-x-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-2">
                 <MapPin className="h-5 w-5 text-orange-300" />
-                <span className="text-sm font-medium">Provence-Alpes-Côte d'Azur</span>
+                <span className="text-sm font-medium">Île-de-France</span>
               </div>
               <div className="flex items-center space-x-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-2">
                 <Star className="h-5 w-5 text-yellow-300" />
-                <span className="text-sm font-medium">28 secteurs couverts</span>
+                <span className="text-sm font-medium">20 secteurs couverts</span>
               </div>
               <div className="flex items-center space-x-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-2">
                 <Building2 className="h-5 w-5 text-green-300" />
-                <span className="text-sm font-medium">Spécialiste plaquiste</span>
+                <span className="text-sm font-medium">Entrepreneur bâtiment</span>
               </div>
             </div>
           </div>
@@ -89,7 +81,7 @@ export default function SecteurIndexClient() {
               Choisissez votre secteur
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Cliquez sur votre secteur pour découvrir nos prestations de plaquiste spécialisées dans votre zone.
+              Cliquez sur votre secteur pour découvrir nos prestations d'entrepreneur du bâtiment spécialisées dans votre zone.
             </p>
           </div>
 
@@ -112,7 +104,7 @@ export default function SecteurIndexClient() {
                     <ChevronRight className="h-5 w-5 text-gray-400 group-hover:text-orange-600 group-hover:translate-x-1 transition-all duration-200" />
                   </div>
                   <p className="text-sm text-gray-600 mt-2">
-                    Cloisons sèches, doublage, faux plafonds, finitions
+                    Gros œuvre, carrelage, ravalement, couverture, charpente
                   </p>
                 </Link>
               </motion.div>
@@ -128,7 +120,7 @@ export default function SecteurIndexClient() {
             Votre secteur n'est pas listé ?
           </h2>
           <p className="text-xl text-gray-600 mb-8">
-            Nous intervenons sur toute la région PACA pour vos travaux de plaquiste. 
+            Nous intervenons sur toute l'Île-de-France pour vos travaux de bâtiment. 
             Contactez-nous pour connaître nos possibilités d'intervention dans votre secteur.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -139,11 +131,11 @@ export default function SecteurIndexClient() {
               Nous contacter
             </Link>
             <Link
-              href="tel:0659764995"
+              href="tel:0695525372"
               className="inline-flex items-center justify-center px-6 py-3 bg-white text-gray-900 font-semibold rounded-lg border border-gray-300 hover:bg-gray-50 transition-colors duration-200"
             >
               <Phone className="h-4 w-4 mr-2" />
-              06 59 76 49 95
+              06 95 52 53 72
             </Link>
           </div>
         </div>

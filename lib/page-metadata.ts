@@ -3,8 +3,8 @@ import { generateMetadata } from './seo-config';
 
 // Métadonnées pour la page d'accueil
 export const homeMetadata: Metadata = generateMetadata(
-  "MARQUES VAZ PLACO - Spécialiste Plaquiste Marseille",
-  "MARQUES VAZ PLACO, spécialiste plaquiste à Marseille. Cloisons sèches, doublage, faux plafonds, finitions et rénovation placo. Devis gratuit et intervention rapide en PACA.",
+  "MONTEBAT - Entrepreneur du Bâtiment Multi-Spécialités",
+  "MONTEBAT, entrepreneur du bâtiment spécialisé en gros œuvre, carrelage, ravalement, couverture et charpente. Plus de 5 ans d'expérience en Île-de-France. Devis gratuit.",
   "/og-image.jpg",
   "/"
 );

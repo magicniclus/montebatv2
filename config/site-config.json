@@ -1,33 +1,32 @@
 {
   "company": {
-    "name": "MARQUES VAZ PLACO",
-    "legalName": "Marques Vaz Placo - Spécialiste plaquiste à Marseille",
-    "address": "Marseille, Provence-Alpes-Côte d'Azur",
-    "phone": "06 59 76 49 95",
-    "email": "amiltonvazmarques@gmail.com",
+    "name": "MONTEBAT",
+    "legalName": "Montebat - Entrepreneur du bâtiment spécialisé gros œuvre",
+    "address": "Yvelines (78) - Toute la France",
+    "phone": "06 95 52 53 72",
+    "email": "ose.varela92@outlook.fr",
     "siret": "En cours",
-    "ceo": "Amilton Vaz"
+    "ceo": "Jose Varela"
   },
   "hero": {
-    "title": "MARQUES VAZ PLACO - Spécialiste Plaquiste à Marseille",
-    "subtitle": "Entrepreneur du bâtiment spécialisé dans les travaux de placo et cloisons sèches. Pose, rénovation et finition de cloisons, doublages, faux plafonds à Marseille et région PACA. Un service professionnel et de qualité pour tous vos projets de plaquiste.",
+    "title": "MONTEBAT - Entrepreneur du Bâtiment Multi-Spécialités",
+    "subtitle": "Entrepreneur du bâtiment spécialisé dans le gros œuvre, carrelage, ravalement, couverture et charpente. Plus de 5 ans d'expérience dans le secteur du bâtiment avec une équipe qualifiée pour tous vos projets de construction et rénovation.",
     "buttonText": "Demander un devis",
     "buttonHref": "#contact",
-    "backgroundImage": "",
-    "backgroundVideo": "/video.mp4",
+    "backgroundImage": "/bg.png",
     "bulletPoints": [
-      "Plaquiste professionnel depuis 2015",
-      "Expertise en cloisons et doublages",
-      "Intervention rapide à Marseille et PACA"
+      "Entrepreneur du bâtiment depuis 5 ans",
+      "Équipe de 2 à 5 collaborateurs qualifiés",
+      "Intervention dans toute la France"
     ]
   },
   "about": {
     "sections": [
       {
         "smallTitle": "Notre expertise",
-        "title": "Spécialiste des travaux de plaquiste",
+        "title": "Spécialiste du bâtiment multi-services",
         "subtitle": "Expertise technique et qualité garanties",
-        "content": "Marques Vaz Placo est votre partenaire de confiance pour tous vos travaux de plaquiste à Marseille. Nous intervenons sur la pose de cloisons sèches, doublages, faux plafonds, isolation et finitions. Notre expertise technique et notre savoir-faire nous permettent de réaliser efficacement tous vos projets de rénovation et construction.",
+        "content": "Montebat est votre partenaire de confiance pour tous vos travaux de bâtiment. Nous intervenons sur le gros œuvre, carrelage, ravalement, couverture et charpente. Notre expertise technique et notre savoir-faire nous permettent de réaliser efficacement tous vos projets de construction et rénovation dans toute la France.",
         "image": "/images-clients/9.jpeg",
         "gradientFrom": "#ff7e5f",
         "gradientTo": "#feb47b",
@@ -37,9 +36,9 @@
       },
       {
         "smallTitle": "Nos spécialités",
-        "title": "Solutions plaquiste complètes",
+        "title": "Solutions bâtiment complètes",
         "subtitle": "Intervention rapide et finitions soignées",
-        "content": "Ce qui nous distingue, c'est notre expertise technique, notre réactivité et notre capacité à réaliser des finitions parfaites. Chaque chantier est pour nous une nouvelle occasion de démontrer notre savoir-faire en matière de plaquiste. Nous maîtrisons parfaitement les normes techniques et de sécurité en vigueur dans le secteur du bâtiment.",
+        "content": "Ce qui nous distingue, c'est notre expertise technique, notre réactivité et notre capacité à réaliser des finitions parfaites. Chaque chantier est pour nous une nouvelle occasion de démontrer notre savoir-faire dans le secteur du bâtiment. Nous maîtrisons parfaitement les normes techniques et de sécurité en vigueur, avec une garantie décennale pour votre sérénité.",
         "image": "/images-clients/3.jpeg",
         "gradientFrom": "#667eea",
         "gradientTo": "#764ba2",
@@ -51,87 +50,147 @@
   },
   "gallery": {
     "title": "Nos Réalisations",
-    "subtitle": "Découvrez nos réalisations de travaux de plaquiste, cloisons, doublages et faux plafonds à Marseille et région PACA",
+    "subtitle": "Découvrez nos réalisations en gros œuvre, carrelage, ravalement, couverture et charpente dans toute la France",
     "initialDisplayCount": 8,
     "images": [
       {
         "src": "/images-clients/1.jpeg",
-        "alt": "Réalisation Marques Vaz Placo - Pose cloisons sèches",
-        "title": "Pose de cloisons sèches"
+        "alt": "Réalisation MONTEBAT - Pose carrelage sol",
+        "title": "Pose carrelage professionnel"
       },
       {
         "src": "/images-clients/2.jpeg",
-        "alt": "Réalisation Marques Vaz Placo - Doublage et isolation",
-        "title": "Doublage et isolation des murs"
+        "alt": "Réalisation MONTEBAT - Carrelage salle de bain",
+        "title": "Carrelage salle de bain"
       },
       {
         "src": "/images-clients/3.jpeg",
-        "alt": "Réalisation Marques Vaz Placo - Faux plafonds suspendus",
-        "title": "Installation faux plafonds suspendus"
+        "alt": "Réalisation MONTEBAT - Préparation sol carrelage",
+        "title": "Préparation et ragréage"
       },
       {
         "src": "/images-clients/4.jpeg",
-        "alt": "Réalisation Marques Vaz Placo - Cloisons courbes",
-        "title": "Cloisons courbes et formes complexes"
+        "alt": "Réalisation MONTEBAT - Gros œuvre fondations",
+        "title": "Gros œuvre et fondations"
       },
       {
         "src": "/images-clients/5.jpeg",
-        "alt": "Réalisation Marques Vaz Placo - Rénovation placo",
-        "title": "Rénovation et réparation placo"
+        "alt": "Réalisation MONTEBAT - Structure béton",
+        "title": "Structure béton armé"
       },
       {
         "src": "/images-clients/6.jpeg",
-        "alt": "Réalisation Marques Vaz Placo - Finitions parfaites",
-        "title": "Finitions et bandes placo"
+        "alt": "Réalisation MONTEBAT - Charpente bois",
+        "title": "Charpente traditionnelle"
       },
       {
         "src": "/images-clients/7.jpeg",
-        "alt": "Réalisation Marques Vaz Placo - Isolation thermique",
-        "title": "Isolation phonique et thermique"
+        "alt": "Réalisation MONTEBAT - Couverture toiture",
+        "title": "Travaux de couverture"
       },
       {
         "src": "/images-clients/8.jpeg",
-        "alt": "Réalisation Marques Vaz Placo - Aménagement combles",
-        "title": "Aménagement de combles"
+        "alt": "Réalisation MONTEBAT - Ravalement façade",
+        "title": "Ravalement de façade"
       },
       {
         "src": "/images-clients/9.jpeg",
-        "alt": "Réalisation Marques Vaz Placo - Cloisons professionnelles",
-        "title": "Cloisons pour bureaux et commerces"
+        "alt": "Réalisation MONTEBAT - Rénovation complète",
+        "title": "Rénovation bâtiment"
       },
       {
         "src": "/images-clients/10.jpeg",
-        "alt": "Réalisation Marques Vaz Placo - Placo décoratif",
-        "title": "Placo décoratif et design"
+        "alt": "Réalisation MONTEBAT - Extension maison",
+        "title": "Extension et agrandissement"
       },
       {
         "src": "/images-clients/11.jpeg",
-        "alt": "Réalisation Marques Vaz Placo - Cloisons modernes",
-        "title": "Cloisons modernes et contemporaines"
+        "alt": "Réalisation MONTEBAT - Construction neuve",
+        "title": "Construction neuve"
       },
       {
         "src": "/images-clients/12.jpeg",
-        "alt": "Réalisation Marques Vaz Placo - Rénovation appartement",
-        "title": "Rénovation complète appartement"
+        "alt": "Réalisation MONTEBAT - Maison individuelle",
+        "title": "Maison individuelle"
       },
       {
         "src": "/images-clients/13.jpeg",
-        "alt": "Réalisation Marques Vaz Placo - Travaux sur mesure",
-        "title": "Travaux sur mesure et personnalisés"
+        "alt": "Réalisation MONTEBAT - Bâtiment commercial",
+        "title": "Construction commerciale"
+      },
+      {
+        "src": "/images-clients/14.jpeg",
+        "alt": "Réalisation MONTEBAT - Réhabilitation",
+        "title": "Réhabilitation bâtiment"
+      },
+      {
+        "src": "/images-clients/15.jpeg",
+        "alt": "Réalisation MONTEBAT - Finitions carrelage",
+        "title": "Finitions de qualité"
+      },
+      {
+        "src": "/images-clients/16.jpeg",
+        "alt": "Réalisation MONTEBAT - Projet sur mesure",
+        "title": "Projet sur mesure"
+      },
+      {
+        "src": "/images-clients/17.jpeg",
+        "alt": "Réalisation MONTEBAT - Travaux intérieurs",
+        "title": "Aménagement intérieur"
+      },
+      {
+        "src": "/images-clients/18.jpeg",
+        "alt": "Réalisation MONTEBAT - Dalle béton",
+        "title": "Coulage dalle béton"
+      },
+      {
+        "src": "/images-clients/19.jpeg",
+        "alt": "Réalisation MONTEBAT - Murs porteurs",
+        "title": "Élévation murs porteurs"
+      },
+      {
+        "src": "/images-clients/20.jpeg",
+        "alt": "Réalisation MONTEBAT - Chape béton",
+        "title": "Chape et ragréage"
+      },
+      {
+        "src": "/images-clients/21.jpeg",
+        "alt": "Réalisation MONTEBAT - Étanchéité",
+        "title": "Étanchéité structure"
+      },
+      {
+        "src": "/images-clients/22.jpeg",
+        "alt": "Réalisation MONTEBAT - Terrassement",
+        "title": "Terrassement et préparation"
+      },
+      {
+        "src": "/images-clients/23.jpeg",
+        "alt": "Réalisation MONTEBAT - Maçonnerie",
+        "title": "Maçonnerie générale"
+      },
+      {
+        "src": "/images-clients/24.jpeg",
+        "alt": "Réalisation MONTEBAT - Isolation",
+        "title": "Isolation thermique"
+      },
+      {
+        "src": "/images-clients/25.jpeg",
+        "alt": "Réalisation MONTEBAT - Finitions bâtiment",
+        "title": "Finitions et détails"
       }
     ]
   },
   "contact": {
     "title": "Contactez-nous",
-    "subtitle": "Parlons de vos besoins en travaux de plaquiste, cloisons, doublages, faux plafonds ou rénovation à Marseille et région PACA"
+    "subtitle": "Parlons de vos besoins en gros œuvre, carrelage, ravalement, couverture, charpente ou rénovation dans toute la France"
   },
   "team": {
     "members": [
       {
-        "name": "Amilton Vaz",
-        "position": "Fondateur & Plaquiste Professionnel",
-        "description": "Entrepreneur du bâtiment spécialisé dans les travaux de plaquiste depuis 2015, j'ai développé une expertise technique pointue dans la pose de cloisons sèches, doublages, faux plafonds et finitions. Mon expérience me permet d'intervenir rapidement et efficacement sur tous types de projets de rénovation et construction. Marques Vaz Placo, c'est la garantie d'un service professionnel et de qualité pour tous vos besoins en plaquiste.",
-        "photo": "/client.jpeg"
+        "name": "Jose Varela",
+        "position": "Fondateur & Entrepreneur du Bâtiment",
+        "description": "Entrepreneur du bâtiment depuis 5 ans, j'ai développé une expertise technique pointue dans le gros œuvre, carrelage, ravalement, couverture et charpente. Mon expérience et celle de mon équipe de 2 à 5 collaborateurs nous permettent d'intervenir rapidement et efficacement sur tous types de projets de construction et rénovation. Montebat, c'est la garantie d'un service professionnel avec garantie décennale pour tous vos besoins dans le bâtiment.",
+        "photo": "/client.jpg"
       }
     ]
   },

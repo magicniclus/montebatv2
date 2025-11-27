@@ -52,10 +52,10 @@ export default function CGVClient() {
               <div className="space-y-4 text-gray-600 leading-relaxed">
                 <p>
                   Les présentes Conditions Générales de Vente (CGV) régissent les relations contractuelles entre 
-                  MARQUES VAZ PLACO, Entrepreneur individuel, immatriculé sous le numéro SIRET 920 961 729 00018, 
-                  dont l'adresse est située 9 RUE GARNIER, 13010 MARSEILLE, 
-                  ci-après dénommée « MARQUES VAZ PLACO » ou « l'Entreprise », et toute personne physique ou morale, 
-                  ci-après dénommée « le Client », souhaitant bénéficier des services de travaux de plaquiste proposés.
+                  MONTEBAT, Entrepreneur individuel, immatriculé sous le numéro SIRET 914 100 342 00015, 
+                  dont l'adresse est située 7 BOULEVARD MARTIN LUTHER KING, 78190 TRAPPES, 
+                  ci-après dénommée « MONTEBAT » ou « l'Entreprise », et toute personne physique ou morale, 
+                  ci-après dénommée « le Client », souhaitant bénéficier des services d'entrepreneur du bâtiment proposés.
                 </p>
                 <p>
                   L'acceptation des présentes CGV est matérialisée par la validation de toute commande ou demande de service. 
@@ -69,17 +69,17 @@ export default function CGVClient() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">Article 1 - Objet</h2>
               <div className="space-y-4 text-gray-600 leading-relaxed">
                 <p>
-                  MARQUES VAZ PLACO est une entreprise spécialisée dans les travaux de plaquiste et d'aménagement intérieur. 
+                  MONTEBAT est une entreprise spécialisée dans les travaux d'entrepreneur du bâtiment multi-spécialités. 
                   L'Entreprise propose les services suivants :
                 </p>
                 <ul className="list-disc list-inside space-y-2 ml-4">
-                  <li>Pose et installation de cloisons sèches en plaques de plâtre</li>
-                  <li>Doublage des murs avec isolation thermique et phonique</li>
-                  <li>Installation de faux plafonds suspendus</li>
-                  <li>Finitions et pose de bandes de joints</li>
-                  <li>Rénovation et réparation de cloisons existantes</li>
+                  <li>Gros œuvre : fondations, murs porteurs, dalles béton, structure</li>
+                  <li>Carrelage : pose professionnelle intérieur et extérieur</li>
+                  <li>Ravalement de façade : nettoyage, réparation, enduits, peinture</li>
+                  <li>Couverture : toiture, tuiles, ardoises, zinc</li>
+                  <li>Charpente : bois traditionnelle et métallique</li>
                   <li>Établissement de devis gratuits et personnalisés</li>
-                  <li>Expertise technique spécialisée en plâtrerie</li>
+                  <li>Expertise technique spécialisée en bâtiment</li>
                 </ul>
               </div>
             </div>
@@ -94,7 +94,7 @@ export default function CGVClient() {
                 </p>
                 <p>
                   Le devis est valable 30 jours à compter de sa date d'émission. Passé ce délai, 
-                  MARQUES VAZ PLACO se réserve le droit de modifier les prix proposés.
+                  MONTEBAT se réserve le droit de modifier les prix proposés.
                 </p>
                 <p>
                   L'acceptation du devis par le Client, matérialisée par sa signature et le versement de l'acompte éventuel, 
@@ -254,7 +254,7 @@ export default function CGVClient() {
                 </p>
                 <p>
                   Les présentes CGV sont soumises au droit français. En cas de litige, 
-                  les tribunaux de Paris seront seuls compétents.
+                  les tribunaux de Versailles seront seuls compétents.
                 </p>
               </div>
             </div>
@@ -285,7 +285,7 @@ export default function CGVClient() {
                 <Calendar className="h-5 w-5 text-gray-600" />
                 <span className="text-sm font-semibold text-gray-700">Dernière mise à jour</span>
               </div>
-              <p className="text-gray-600">25 août 2025</p>
+              <p className="text-gray-600">27 novembre 2025</p>
             </div>
           </motion.div>
         </div>

@@ -21,32 +21,31 @@ export default function Navigation() {
   const [showSectorsDropdown, setShowSectorsDropdown] = useState(false);
   const [isMounted, setIsMounted] = useState(false);
   const pathname = usePathname();
-  const phoneNumber = "06 59 76 49 95";
+  const phoneNumber = "06 95 52 53 72";
 
   // Détecter si on est sur la page d'accueil
   const isHomePage = pathname === '/';
 
   // Liste des services pour le dropdown
   const servicesLinks = [
-    { name: 'Cloisons Sèches', href: '/services/cloisons-seches' },
-    { name: 'Doublage et Isolation', href: '/services/doublage-isolation' },
-    { name: 'Faux Plafonds', href: '/services/faux-plafonds' },
-    { name: 'Finitions et Bandes', href: '/services/finitions-bandes' },
-    { name: 'Rénovation Placo', href: '/services/renovation-placo' },
+    { name: 'Gros Œuvre', href: '/services/gros-oeuvre' },
+    { name: 'Carrelage', href: '/services/carrelage' },
+    { name: 'Ravalement', href: '/services/ravalement' },
+    { name: 'Couverture', href: '/services/couverture' },
+    { name: 'Charpente', href: '/services/charpente' },
   ];
 
-  // Liste des secteurs pour le dropdown
+  // Liste des secteurs pour le dropdown (maximum 10)
   const sectorsLinks = [
-    { name: 'Marseille (13)', href: '/secteur/plaquiste-marseille-13' },
-    { name: 'Aix-en-Provence', href: '/secteur/plaquiste-aix-en-provence' },
-    { name: 'Aubagne', href: '/secteur/plaquiste-aubagne' },
-    { name: 'Martigues', href: '/secteur/plaquiste-martigues' },
-    { name: 'Salon-de-Provence', href: '/secteur/plaquiste-salon-de-provence' },
-    { name: 'Istres', href: '/secteur/plaquiste-istres' },
-    { name: 'Vitrolles', href: '/secteur/plaquiste-vitrolles' },
-    { name: 'Cassis', href: '/secteur/plaquiste-cassis' },
-    { name: 'La Ciotat', href: '/secteur/plaquiste-la-ciotat' },
-    { name: 'Gardanne', href: '/secteur/plaquiste-gardanne' },
+    { name: 'Saint-Germain-en-Laye', href: '/secteur/entrepreneur-batiment-saint-germain-en-laye' },
+    { name: 'Versailles', href: '/secteur/entrepreneur-batiment-versailles' },
+    { name: 'Nanterre', href: '/secteur/entrepreneur-batiment-nanterre' },
+    { name: 'Boulogne-Billancourt', href: '/secteur/entrepreneur-batiment-boulogne-billancourt' },
+    { name: 'Courbevoie', href: '/secteur/entrepreneur-batiment-courbevoie' },
+    { name: 'Rueil-Malmaison', href: '/secteur/entrepreneur-batiment-rueil-malmaison' },
+    { name: 'Colombes', href: '/secteur/entrepreneur-batiment-colombes' },
+    { name: 'Levallois-Perret', href: '/secteur/entrepreneur-batiment-levallois-perret' },
+    { name: 'Poissy', href: '/secteur/entrepreneur-batiment-poissy' },
     { name: 'Voir tous nos secteurs', href: '/secteur' },
   ];
 
@@ -170,7 +169,7 @@ export default function Navigation() {
               >
                 <Image 
                   src="/logo.png" 
-                  alt="Logo MARQUES VAZ PLACO" 
+                  alt="Logo MONTEBAT" 
                   width={56} 
                   height={56} 
                   className="object-contain"
@@ -395,7 +394,7 @@ export default function Navigation() {
                 >
                   <Image 
                     src="/logo.png" 
-                    alt="Logo MARQUES VAZ PLACO" 
+                    alt="Logo MONTEBAT" 
                     width={48} 
                     height={48} 
                     className="object-contain"

@@ -14,30 +14,29 @@ export interface SEOConfig {
 }
 
 export const seoConfig: SEOConfig = {
-  title: "MARQUES VAZ PLACO - Spécialiste Plaquiste à Marseille",
-  description: "Marques Vaz Placo, entrepreneur du bâtiment spécialisé en travaux de plaquiste : cloisons sèches, doublage, faux plafonds, finitions à Marseille et région PACA. Devis gratuit.",
+  title: "MONTEBAT - Entrepreneur du Bâtiment Multi-Spécialités",
+  description: "MONTEBAT, entrepreneur du bâtiment spécialisé en gros œuvre, carrelage, ravalement, couverture et charpente. Plus de 5 ans d'expérience en Île-de-France. Devis gratuit.",
   keywords: [
-    "plaquiste Marseille",
-    "cloisons sèches Marseille",
-    "doublage murs Marseille",
-    "faux plafonds Marseille",
-    "finitions placo Marseille",
-    "travaux plaquiste PACA",
-    "MARQUES VAZ PLACO",
-    "placo Provence-Alpes-Côte d'Azur",
-    "entrepreneur plaquiste Marseille",
-    "devis gratuit plaquiste",
-    "spécialiste placo Marseille",
-    "rénovation placo Marseille",
-    "isolation thermique Marseille"
+    "entrepreneur bâtiment Île-de-France",
+    "gros œuvre",
+    "carrelage",
+    "ravalement façade",
+    "couverture toiture",
+    "charpente",
+    "MONTEBAT",
+    "construction rénovation",
+    "entrepreneur construction",
+    "devis gratuit bâtiment",
+    "garantie décennale",
+    "travaux bâtiment France"
   ],
-  author: "MARQUES VAZ PLACO",
-  siteUrl: "https://marques-vaz-placo.fr",
-  siteName: "MARQUES VAZ PLACO - Spécialiste Plaquiste Marseille",
+  author: "MONTEBAT",
+  siteUrl: "https://montebat.fr",
+  siteName: "MONTEBAT - Entrepreneur du Bâtiment",
   locale: "fr_FR",
   type: "website",
   image: "/og-image.jpg",
-  twitterHandle: "@marquesvazplaco"
+  twitterHandle: "@montebat"
 };
 
 export function generateMetadata(
@@ -114,8 +113,8 @@ export const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "@id": `${seoConfig.siteUrl}#organization`,
-  "name": "MARQUES VAZ PLACO",
-  "legalName": "Marques Vaz Placo - Spécialiste plaquiste à Marseille",
+  "name": "MONTEBAT",
+  "legalName": "MONTEBAT - Entrepreneur du bâtiment multi-spécialités",
   "url": seoConfig.siteUrl,
   "logo": `${seoConfig.siteUrl}/logo.png`,
   "image": `${seoConfig.siteUrl}/og-image.jpg`,

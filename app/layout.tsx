@@ -5,32 +5,32 @@ import Navigation from "../components/Navigation";
 import Footer from "../components/Footer";
 
 export const metadata: Metadata = {
-  title: "MARQUES VAZ PLACO - Spécialiste Plaquiste Marseille | Cloisons Sèches PACA",
-  description: "MARQUES VAZ PLACO, spécialiste plaquiste à Marseille : cloisons sèches, doublage isolation, faux plafonds, finitions et rénovation placo. Intervention rapide en région PACA.",
-  keywords: "plaquiste Marseille, cloisons sèches Marseille, doublage isolation PACA, faux plafonds Marseille, finitions placo, rénovation placo, MARQUES VAZ PLACO, entrepreneur plaquiste",
-  authors: [{ name: "MARQUES VAZ PLACO" }],
-  creator: "MARQUES VAZ PLACO",
-  publisher: "MARQUES VAZ PLACO",
+  title: "MONTEBAT - Entrepreneur du Bâtiment Multi-Spécialités | Île-de-France",
+  description: "MONTEBAT, entrepreneur du bâtiment spécialisé en gros œuvre, carrelage, ravalement, couverture et charpente. Plus de 5 ans d'expérience en Île-de-France. Devis gratuit.",
+  keywords: "entrepreneur bâtiment Île-de-France, gros œuvre, carrelage, ravalement façade, couverture toiture, charpente, MONTEBAT, construction rénovation, devis gratuit, garantie décennale",
+  authors: [{ name: "MONTEBAT" }],
+  creator: "MONTEBAT",
+  publisher: "MONTEBAT",
   formatDetection: {
     email: false,
     address: false,
     telephone: false,
   },
-  metadataBase: new URL("https://marques-vaz-placo.fr"),
+  metadataBase: new URL("https://montebat.fr"),
   alternates: {
-    canonical: "https://marques-vaz-placo.fr",
+    canonical: "https://montebat.fr",
   },
   openGraph: {
-    title: "MARQUES VAZ PLACO - Spécialiste Plaquiste Marseille",
-    description: "MARQUES VAZ PLACO, spécialiste plaquiste : cloisons sèches, doublage isolation, faux plafonds, finitions et rénovation placo en région PACA.",
-    url: "https://marques-vaz-placo.fr",
-    siteName: "MARQUES VAZ PLACO - Spécialiste Plaquiste",
+    title: "MONTEBAT - Entrepreneur du Bâtiment Multi-Spécialités",
+    description: "MONTEBAT, entrepreneur du bâtiment spécialisé en gros œuvre, carrelage, ravalement, couverture et charpente. Plus de 5 ans d'expérience en Île-de-France.",
+    url: "https://montebat.fr",
+    siteName: "MONTEBAT - Entrepreneur du Bâtiment",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "MARQUES VAZ PLACO - Spécialiste Plaquiste Marseille",
+        alt: "MONTEBAT - Entrepreneur du Bâtiment Multi-Spécialités",
       },
     ],
     locale: "fr_FR",
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "MARQUES VAZ PLACO - Spécialiste Plaquiste",
-    description: "Spécialiste plaquiste : cloisons sèches, doublage isolation, faux plafonds, finitions et rénovation placo en région PACA.",
+    title: "MONTEBAT - Entrepreneur du Bâtiment",
+    description: "Entrepreneur du bâtiment spécialisé en gros œuvre, carrelage, ravalement, couverture et charpente. Plus de 5 ans d'expérience en Île-de-France.",
     images: ["/og-image.jpg"],
   },
   robots: {

@@ -3,23 +3,23 @@ import ContactClient from './contact-client';
 
 // Métadonnées SEO pour la page contact
 export const metadata: Metadata = {
-  title: "Contact - RAFCOM | Devis Gratuit Travaux Fibre Optique Paris",
-  description: "Contactez RAFCOM pour vos travaux fibre optique : débouchage fourreaux, détection blocages, raccordements complexes et urgences fibre en Île-de-France. Devis gratuit et personnalisé.",
-  keywords: "contact RAFCOM, devis gratuit fibre optique, contact spécialiste fibre Paris, devis débouchage fourreaux, contact urgence fibre, travaux fibre contact",
-  authors: [{ name: "RAFCOM" }],
-  creator: "RAFCOM",
-  publisher: "RAFCOM",
+  title: "Contact - MONTEBAT | Devis Gratuit Entrepreneur Bâtiment",
+  description: "Contactez MONTEBAT pour vos travaux de bâtiment : gros œuvre, carrelage, ravalement, couverture et charpente dans toute la France. Devis gratuit et personnalisé.",
+  keywords: "contact MONTEBAT, devis gratuit bâtiment, contact entrepreneur bâtiment, devis gros œuvre, contact travaux bâtiment, entrepreneur construction",
+  authors: [{ name: "MONTEBAT" }],
+  creator: "MONTEBAT",
+  publisher: "MONTEBAT",
   openGraph: {
-    title: "Contact RAFCOM - Devis Gratuit Travaux Fibre Optique Paris",
-    description: "Contactez nos experts en travaux fibre optique pour votre projet. Devis gratuit et personnalisé en Île-de-France.",
+    title: "Contact MONTEBAT - Devis Gratuit Entrepreneur Bâtiment",
+    description: "Contactez nos experts en travaux de bâtiment pour votre projet. Devis gratuit et personnalisé dans toute la France.",
     type: "website",
     locale: "fr_FR",
-    siteName: "RAFCOM - Spécialiste Travaux Fibre Optique",
+    siteName: "MONTEBAT - Entrepreneur du Bâtiment",
   },
   twitter: {
     card: "summary",
-    title: "Contact RAFCOM - Devis Gratuit Fibre Optique",
-    description: "Contactez nos experts en travaux fibre optique pour votre projet en Île-de-France.",
+    title: "Contact MONTEBAT - Devis Gratuit Bâtiment",
+    description: "Contactez nos experts en travaux de bâtiment pour votre projet dans toute la France.",
   },
   robots: {
     index: true,

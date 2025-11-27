@@ -8,16 +8,16 @@ export function generateServiceMetadata(
   description: string,
   keywords: string[]
 ): Metadata {
-  const title = `${serviceName} ${location} - MARQUES VAZ PLACO | Devis Gratuit`;
-  const metaDescription = `${description} Devis gratuit et personnalisé pour vos travaux de ${serviceName.toLowerCase()} à ${location}. Contactez MARQUES VAZ PLACO.`;
+  const title = `${serviceName} ${location} - MONTEBAT | Devis Gratuit`;
+  const metaDescription = `${description} Devis gratuit et personnalisé pour vos travaux de ${serviceName.toLowerCase()} à ${location}. Contactez MONTEBAT.`;
 
   return {
     title,
     description: metaDescription,
-    keywords: [...keywords, 'devis gratuit', 'MARQUES VAZ PLACO', location].join(', '),
-    authors: [{ name: 'MARQUES VAZ PLACO' }],
-    creator: 'MARQUES VAZ PLACO',
-    publisher: 'MARQUES VAZ PLACO',
+    keywords: [...keywords, 'devis gratuit', 'MONTEBAT', location].join(', '),
+    authors: [{ name: 'MONTEBAT' }],
+    creator: 'MONTEBAT',
+    publisher: 'MONTEBAT',
     formatDetection: {
       email: false,
       address: false,

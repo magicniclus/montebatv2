@@ -20,23 +20,23 @@ export default function Footer() {
   ];
 
   const servicesLinks = [
-    { name: 'Cloisons Sèches', href: '/services/cloisons-seches' },
-    { name: 'Doublage et Isolation', href: '/services/doublage-isolation' },
-    { name: 'Faux Plafonds', href: '/services/faux-plafonds' },
-    { name: 'Finitions et Bandes', href: '/services/finitions-bandes' },
-    { name: 'Rénovation Placo', href: '/services/renovation-placo' },
+    { name: 'Gros Œuvre', href: '/services/gros-oeuvre' },
+    { name: 'Carrelage', href: '/services/carrelage' },
+    { name: 'Ravalement', href: '/services/ravalement' },
+    { name: 'Couverture', href: '/services/couverture' },
+    { name: 'Charpente', href: '/services/charpente' },
   ];
 
   const sectorsLinks = [
-    { name: 'Marseille (13)', href: '/secteur/plaquiste-marseille-13' },
-    { name: 'Aix-en-Provence', href: '/secteur/plaquiste-aix-en-provence' },
-    { name: 'Aubagne', href: '/secteur/plaquiste-aubagne' },
-    { name: 'Martigues', href: '/secteur/plaquiste-martigues' },
-    { name: 'Salon-de-Provence', href: '/secteur/plaquiste-salon-de-provence' },
-    { name: 'Istres', href: '/secteur/plaquiste-istres' },
-    { name: 'Vitrolles', href: '/secteur/plaquiste-vitrolles' },
-    { name: 'Cassis', href: '/secteur/plaquiste-cassis' },
-    { name: 'La Ciotat', href: '/secteur/plaquiste-la-ciotat' },
+    { name: 'Saint-Germain-en-Laye', href: '/secteur/entrepreneur-batiment-saint-germain-en-laye' },
+    { name: 'Versailles', href: '/secteur/entrepreneur-batiment-versailles' },
+    { name: 'Nanterre', href: '/secteur/entrepreneur-batiment-nanterre' },
+    { name: 'Boulogne-Billancourt', href: '/secteur/entrepreneur-batiment-boulogne-billancourt' },
+    { name: 'Courbevoie', href: '/secteur/entrepreneur-batiment-courbevoie' },
+    { name: 'Rueil-Malmaison', href: '/secteur/entrepreneur-batiment-rueil-malmaison' },
+    { name: 'Colombes', href: '/secteur/entrepreneur-batiment-colombes' },
+    { name: 'Levallois-Perret', href: '/secteur/entrepreneur-batiment-levallois-perret' },
+    { name: 'Poissy', href: '/secteur/entrepreneur-batiment-poissy' },
     { name: 'Voir tous nos secteurs', href: '/secteur' },
   ];
 
@@ -62,7 +62,7 @@ export default function Footer() {
                 >
                   <Image 
                     src="/logo.png" 
-                    alt="Logo MARQUES VAZ PLACO" 
+                    alt="Logo MONTEBAT" 
                     width={56} 
                     height={56} 
                     className="object-contain"
@@ -70,13 +70,13 @@ export default function Footer() {
                 </motion.div>
               </div>
               <p className="text-slate-300 text-sm leading-relaxed">
-                Entrepreneur du bâtiment spécialisé dans les travaux de plaquiste : cloisons sèches, doublage, faux plafonds, finitions et rénovation à Marseille et région PACA.
+                MONTEBAT - Entrepreneur du bâtiment spécialisé en gros œuvre, carrelage, ravalement, couverture et charpente. Intervention dans toute la France avec garantie décennale.
               </p>
               <a 
-                href="tel:0659764995" 
+                href="tel:0695525372" 
                 className="text-primary hover:text-primary/80 text-sm font-medium transition-colors"
               >
-                06 59 76 49 95
+                06 95 52 53 72
               </a>
             </motion.div>
 
@@ -161,11 +161,11 @@ export default function Footer() {
               <h3 className="text-lg font-semibold">Contact</h3>
               <div className="space-y-2">
                 <a 
-                  href="tel:0659764995"
+                  href="tel:0695525372"
                   className="text-slate-300 hover:text-white text-sm transition-colors duration-200 block flex items-center space-x-2"
                 >
                   <Phone className="h-4 w-4" />
-                  <span>06 59 76 49 95</span>
+                  <span>06 95 52 53 72</span>
                 </a>
                 <p className="text-slate-400 text-xs">
                   Service gratuit 7j/7 de 9h à 19h
@@ -186,7 +186,7 @@ export default function Footer() {
               transition={{ duration: 0.6, delay: 0.3 }}
               viewport={{ once: true }}
             >
-              © {currentYear} MARQUES VAZ PLACO. Tous droits réservés.
+              © {currentYear} MONTEBAT. Tous droits réservés.
             </motion.p>
 
             {/* Powered by */}
