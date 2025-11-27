@@ -49,11 +49,11 @@ export default function ContactClient() {
   };
 
   const contactInfo = {
-    address: "200 rue de la Croix Nivert\nParis 75015",
-    phone: "07 83 49 01 36",
-    email: "contact@rafcomm.fr",
-    hours: "Lundi - Samedi: 8h00 - 18h00",
-    mapEmbedUrl: "https://maps.google.com/maps?q=200+rue+de+la+Croix+Nivert,+Paris+75015&t=&z=15&ie=UTF8&iwloc=&output=embed"
+    address: "7 BOULEVARD MARTIN LUTHER KING\n78190 TRAPPES",
+    phone: "06 95 52 53 72",
+    email: "ose.varela92@outlook.fr",
+    hours: "Lundi - Samedi: 8h00 - 18h00\nDimanche: Sur rendez-vous",
+    mapEmbedUrl: "https://maps.google.com/maps?q=7+BOULEVARD+MARTIN+LUTHER+KING,+78190+TRAPPES&t=&z=15&ie=UTF8&iwloc=&output=embed"
   };
 
   return (
@@ -74,7 +74,7 @@ export default function ContactClient() {
               Contactez-nous
             </h1>
             <p className="text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto">
-              Un projet de travaux fibre optique ? Notre équipe RAFCOM est là pour vous accompagner dans tous vos besoins en télécommunications et fibre optique.
+              Un projet de travaux de bâtiment ? Notre équipe MONTEBAT est là pour vous accompagner dans tous vos besoins : gros œuvre, carrelage, ravalement, couverture et charpente.
             </p>
           </motion.div>
         </div>
@@ -310,7 +310,7 @@ export default function ContactClient() {
               Besoin d'un devis rapide ?
             </h2>
             <p className="text-xl text-gray-600 mb-8">
-              Appelez-nous directement pour obtenir une estimation gratuite de vos travaux.
+              Appelez-nous directement pour obtenir un devis gratuit et personnalisé pour vos travaux de bâtiment.
             </p>
             <Button
               size="lg"
